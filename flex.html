@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Container1 {
+            background-color: gray;
+            display: flex;
+            flex-direction: row;
+            padding: 10px;
+        }
+
+        .Container2 {
+            background-color: gray;
+            display: flex;
+            flex-direction: row-reverse;
+            padding: 10px;
+        }
+
+        .Container3 {
+            background-color: gray;
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+        }
+
+        .Container4 {
+            background-color: gray;
+            display: flex;
+            flex-direction: column-reverse;
+            padding: 10px;
+        }
+
+        .Container5 {
+            background-color: gray;
+            display: flex;
+            justify-content: flex-start;
+            padding: 10px;
+        }
+
+        .Container6 {
+            background-color: gray;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        .Container7 {
+            background-color: gray;
+            display: flex;
+            justify-content: flex-end;
+            padding: 10px;
+        }
+
+        .Container8 {
+            background-color: gray;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px;
+        }
+
+        .Container9 {
+            background-color: gray;
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+        }
+
+        .Container10 {
+            background-color: gray;
+            display: flex;
+            justify-content: space-evenly;
+            padding: 10px;
+        }
+
+        .Container11 {
+            background-color: gray;
+            display: flex;
+            align-items: flex-start;
+            padding: 10px;
+            height: 200px;
+        }
+
+        .Container12 {
+            background-color: gray;
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            height: 200px;
+        }
+
+        .Container13 {
+            background-color: gray;
+            display: flex;
+            align-items: flex-end;
+            padding: 10px;
+            height: 200px;
+        }
+
+        .Container14 {
+            background-color: gray;
+            display: flex;
+            align-items: stretch;
+            padding: 10px;
+            height: 200px;
+        }
+
+        .Container15 {
+            background-color: gray;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 10px;
+        }
+
+        .Container16 {
+            background-color: gray;
+            display: flex;
+            flex-wrap: nowrap;
+            padding: 10px;
+        }
+
+        .Container17 {
+            background-color: gray;
+            display: flex;
+            flex-wrap: wrap-reverse;
+            padding: 10px;
+        }
+
+        .Container18 {
+            background-color: gray;
+            display: flex;
+            flex-direction: row;
+            padding: 10px;
+        }
+
+        .Container19 {
+            background-color: gray;
+            display: flex;
+            flex-direction: row;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Flex Direction Row</h1>
+    <div class="Container1">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Direction Row-Reverse</h1>
+    <div class="Container2">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Direction Column</h1>
+    <div class="Container3">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Direction Column-Reverse</h1>
+    <div class="Container4">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Justify-Content Start</h1>
+    <div class="Container5">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Justify-Content center</h1>
+    <div class="Container6">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Justify-Content end</h1>
+    <div class="Container7">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Justify-Content space-around</h1>
+    <div class="Container8">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Justify-Content space-between</h1>
+    <div class="Container9">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Justify-Content space-evenly</h1>
+    <div class="Container10">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex aling-items start</h1>
+    <div class="Container11">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex align-items center</h1>
+    <div class="Container12">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex align-items end</h1>
+    <div class="Container13">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex align-items strech</h1>
+    <div class="Container14">
+        <div class="item1" style="background-color: red;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Wrap</h1>
+    <div class="Container15">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex no-wrap</h1>
+    <div class="Container16">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex wrap-reverse</h1>
+    <div class="Container17">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;">box5</div>
+    </div>
+    <h1>Flex Order</h1>
+    <div class="Container18">
+        <div class="item1" style="background-color: red;height: 80px;width: 80px;margin: 3px;order: 2;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;width: 80px;margin: 3px;order: 1;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;width: 80px;margin: 3px;order: 5;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;width: 80px;margin: 3px;order: 4;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;width: 80px;margin: 3px;order: 3;">box5</div>
+    </div>
+    <h1>Flex Grow</h1>
+    <div class="Container19">
+        <div class="item1" style="background-color: red;height: 80px;margin: 3px;flex-grow: 1;">box1</div>
+        <div class="item2" style="background-color: yellow;height: 80px;margin: 3px;flex-grow: 1;">box2</div>
+        <div class="item3" style="background-color: blue;height: 80px;margin: 3px;">box3</div>
+        <div class="item4" style="background-color: black;height: 80px;margin: 3px;">box4</div>
+        <div class="item5" style="background-color: green;height: 80px;margin: 3px;">box5</div>
+    </div>
+
+</body>
+
+</html>

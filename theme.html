@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        video {
+            height: auto;
+            width: 100%;
+        }
+
+        .v1 {
+            display: none;
+        }
+
+        .v2 {
+            display: block;
+        }
+
+        .text2 {
+            position: absolute;
+            font-size: 40px;
+            display: block;
+            color: white;
+
+        }
+
+        .text1 {
+            display: none
+        }
+
+        @media(prefers-color-scheme: light) {
+            video {
+                height: auto;
+                width: 100%;
+            }
+
+            .v1 {
+                display: block;
+            }
+
+            .v2 {
+                display: none;
+            }
+
+            .text1 {
+                position: absolute;
+                font-size: 40px;
+                display: block;
+            }
+
+            .text2 {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="text1">Good Morning 🌄</h1>
+    <h1 class="text2">Good night 🌃</h1>
+    <video class="v1" src="morning.mp4" autoplay muted loop></video>
+    <video class="v2" src="night.mp4" autoplay muted loop></video>
+</body>
+
+</html>
